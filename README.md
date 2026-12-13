@@ -27,7 +27,7 @@ Every bet is small — 0.05 SOL at most, never more than the 1%-of-real-reserve 
 at least 0.012 SOL so each round trip clears the guardrail minimum. Exits are
 mechanical and fast: take profit at +15%, cut at −12%, out immediately if the creator
 sells, and out after ~4 seconds regardless. On the kit's 24-hour dev window this
-finished at about −0.09 SOL with 106 round-trip coins and ~1.2% max drawdown, ahead of
+finished at about −0.10 SOL with 106 round-trip coins and ~1.3% max drawdown, ahead of
 the house pilot bots on the same window; holding positions longer only gave the dump
 time to arrive. The small stake keeps drawdown far inside the 50% guardrail while the
 number of launches clears the 20-coin guardrail many times over.
